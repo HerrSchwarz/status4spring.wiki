@@ -23,6 +23,10 @@ The project is build with different build Systems. This is done for evaluation p
 ## drone
 [![Build Status](https://drone.io/github.com/HerrSchwarz/status4spring/status.png)](https://drone.io/github.com/HerrSchwarz/status4spring/latest)
 
+### Contra
+* No pull request status update, you will have to look at your email or the build it self
+* Only email notifications (no slack, hipchat, ... support)
+
 # Test Coverage
 
 Measured with Jacoco and monitored by codecov.io:
