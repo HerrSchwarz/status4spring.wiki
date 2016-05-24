@@ -10,6 +10,8 @@ The project is build with different build Systems. This is done for evaluation p
 * Lots of thirdparty tools
 
 ### Contra
+* Uses an old Ubuntu (12.04)
+* Uses old software in this image (e.g. mongoDB 2.4.12 from October 16, 2014)
 
 ## Semaphore
  [![Build Status](https://semaphoreci.com/api/v1/herrschwarz/status4spring/branches/develop/badge.svg)](https://semaphoreci.com/herrschwarz/status4spring)
@@ -19,6 +21,7 @@ The project is build with different build Systems. This is done for evaluation p
 
 ### Contra
 * No configuration file in repo -> No config history, no config backup in repo. If the config is destroyed by PEBCAK it cannot easily be recoverd
+* Uses an old Ubuntu (14.04)
 
 ## drone
 [![Build Status](https://drone.io/github.com/HerrSchwarz/status4spring/status.png)](https://drone.io/github.com/HerrSchwarz/status4spring/latest)
