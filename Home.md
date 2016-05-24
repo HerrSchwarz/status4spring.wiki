@@ -5,8 +5,20 @@ The project is build with different build Systems. This is done for evaluation p
 ## Travis-ci 
 [![Build Status](https://travis-ci.org/HerrSchwarz/status4spring.svg)](https://travis-ci.org/HerrSchwarz/status4spring) 
 
+### Pro
+* Can be customized with a .travis.yml, which is located in the root of the project and therefore in your git repo.
+* Lots of thirdparty tools
+
+### Contra
+
 ## Semaphore
  [![Build Status](https://semaphoreci.com/api/v1/herrschwarz/status4spring/branches/develop/badge.svg)](https://semaphoreci.com/herrschwarz/status4spring)
+
+### Pro
+* Has Scheduled builds (e.g. for nightly builds including long running tasks)
+
+### Contra
+* No configuration file in repo -> No config history, no config backup in repo. If the config is destroyed by PEBCAK it cannot easily be recoverd
 
 ## drone
 [![Build Status](https://drone.io/github.com/HerrSchwarz/status4spring/status.png)](https://drone.io/github.com/HerrSchwarz/status4spring/latest)
