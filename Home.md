@@ -18,6 +18,7 @@ The project is build with different build Systems. This is done for evaluation p
 
 ### Pro
 * Has Scheduled builds (e.g. for nightly builds including long running tasks)
+* builds parallel on bare metal
 
 ### Contra
 * No configuration file in repo -> No config history, no config backup in repo. If the config is destroyed by PEBCAK it cannot easily be recoverd
