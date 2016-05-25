@@ -51,4 +51,4 @@ Measured with Jacoco and monitored by codecov.io:
 * Source code needs to be compiled in 'build_command'. Using a two step process (1. download depencencies & buid, 2. test) does not work!
 
 ## Codacy
-[![Codacy Badge](https://api.codacy.com/project/badge/Grade/6b33af614b2f4497bf6c50a1b6ddc3c7)](https://www.codacy.com/app/felix_3/status4spring?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=HerrSchwarz/status4spring&amp;utm_campaign=Badge_Grade) [![Coverity Scan Build Status](https://scan.coverity.com/projects/8954/badge.svg)](https://scan.coverity.com/projects/8954)
+[![Codacy Badge](https://api.codacy.com/project/badge/Grade/6b33af614b2f4497bf6c50a1b6ddc3c7)](https://www.codacy.com/app/felix_3/status4spring?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=HerrSchwarz/status4spring&amp;utm_campaign=Badge_Grade)
