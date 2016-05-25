@@ -36,6 +36,19 @@ Measured with Jacoco and monitored by codecov.io:
 
 ![Code Coverage](https://codecov.io/gh/HerrSchwarz/status4spring/branch/develop/graphs/sunburst.svg)
 
-# Other Stuff:
-
+# Code analysis
+## Coverity
 [![Coverity Scan Build Status](https://scan.coverity.com/projects/8954/badge.svg)](https://scan.coverity.com/projects/8954)
+### Pro
+* Can be used as Travis addon.
+
+### Contra
+* only for OSS
+
+### Need to know
+* The analysis takes some time, should not be done in regular builds
+* Addonn can be configured to run only on certain branches
+* Source code needs to be compiled in 'build_command'. Using a two step process (1. download depencencies & buid, 2. test) does not work!
+
+## Codacy
+[![Codacy Badge](https://api.codacy.com/project/badge/Grade/6b33af614b2f4497bf6c50a1b6ddc3c7)](https://www.codacy.com/app/felix_3/status4spring?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=HerrSchwarz/status4spring&amp;utm_campaign=Badge_Grade) [![Coverity Scan Build Status](https://scan.coverity.com/projects/8954/badge.svg)](https://scan.coverity.com/projects/8954)
