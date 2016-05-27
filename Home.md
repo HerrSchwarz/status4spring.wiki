@@ -32,6 +32,8 @@ The project is build with different build Systems. This is done for evaluation p
 * Only email notifications (no slack, hipchat, ... support)
 
 ### Circle CI
+[![CircleCI](https://circleci.com/gh/HerrSchwarz/status4spring.svg?style=svg)](https://circleci.com/gh/HerrSchwarz/status4spring)
+
 #### Pro
 * Build Process very nice structured, with phase duration + build time statistics
 
