@@ -33,7 +33,7 @@ The project is build with different build Systems. This is done for evaluation p
 
 ### Circle CI
 #### Pro
-* Build Process very nice structured, with phase duration
+* Build Process very nice structured, with phase duration + build time statistics
 
 #### Contra
 * First Build starts directly and fails
