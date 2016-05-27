@@ -1,4 +1,4 @@
-# Builds
+# CI Services
 
 The project is build with different build Systems. This is done for evaluation purposes:
 
@@ -30,6 +30,9 @@ The project is build with different build Systems. This is done for evaluation p
 ### Contra
 * No pull request status update, you will have to look at your email or the build it self
 * Only email notifications (no slack, hipchat, ... support)
+
+### Circle CI
+* Build Process very nice structured, with phase duration
 
 # Test Coverage
 
