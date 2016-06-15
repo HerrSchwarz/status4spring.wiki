@@ -2,10 +2,13 @@
 
 ## Overview
 
-| Metric        | Travis | circle ci | drone | semaphore |
-| ------------- | -------|-----------|-------|-----------|
-| Languages     | 29     | 8         | 11    | 11        |
-| build-file    | yes    | yes       | no?   | no        |
+| Metric             | Travis | circle ci | drone | semaphore |
+| ------------------ | ------ | --------- | ----- | --------- |
+| Languages          | 29     | 8         | 11    | 11        |
+| build-file         | yes    | yes       | no?   | no        |
+| ecrypted envvars   | yes    |           |       |           |
+| ecrypted files     | yes    |           |       |           |
+| archives artifacts |        | yes       | yes   |           |
 
 The project is build with different build Systems. This is done for evaluation purposes:
 
