@@ -1,5 +1,12 @@
 # CI Services
 
+## Overview
+
+| Metric        | Travis | circle ci | drone | semaphore |
+| ------------- | -------|-----------|-------|-----------|
+| Languages     | 29     | 8         | 11    | 11        |
+| build-file    | yes    | yes       | no?   | no        |
+
 The project is build with different build Systems. This is done for evaluation purposes:
 
 ## Travis-ci 
@@ -8,6 +15,7 @@ The project is build with different build Systems. This is done for evaluation p
 ### Pro
 * Can be customized with a .travis.yml, which is located in the root of the project and therefore in your git repo.
 * Lots of thirdparty tools
+* Lots of supported languages
 
 ### Contra
 * Uses an old Ubuntu (12.04)
