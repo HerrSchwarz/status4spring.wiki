@@ -1,5 +1,7 @@
 # CI Services
 
+The project is build with different build Systems. This is done for evaluation purposes.
+
 ## Overview
 
 | Metric             | Travis | circle ci | drone | semaphore |
@@ -9,8 +11,9 @@
 | ecrypted envvars   | yes    |           |       |           |
 | ecrypted files     | yes    |           |       |           |
 | archives artifacts |        | yes       | yes   |           |
+| SSH                | no     | yes       | no    | yes       |
 
-The project is build with different build Systems. This is done for evaluation purposes:
+
 
 ## Travis-ci 
 [![Build Status](https://travis-ci.org/HerrSchwarz/status4spring.svg)](https://travis-ci.org/HerrSchwarz/status4spring) 
