@@ -36,9 +36,11 @@ The project is build with different build Systems. This is done for evaluation p
 
 #### Pro
 * Build Process very nice structured, with phase duration + build time statistics
+* offers ssh access
+* artifact can be made accessable
 
 #### Contra
-* First Build starts directly and fails
+* First Build starts directly after project creation and fails
 
 # Test Coverage
 
